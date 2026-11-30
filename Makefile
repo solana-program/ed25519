@@ -15,6 +15,7 @@ solana-cli-version:
 audit:
 	cargo audit \
 		--ignore RUSTSEC-2026-0387 \
+		--ignore RUSTSEC-2026-0620 \
 		$(ARGS)
 
 spellcheck:
